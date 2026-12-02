@@ -48,7 +48,35 @@ footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 .project-dots button.active{background:#287cf0;transform:scale(1.25)}
 @media(max-width:900px){.case{flex-basis:calc((100% - 16px)/2)}}
 @media(max-width:600px){.projects-slider{gap:7px}.case{flex-basis:100%}.project-arrow{flex-basis:34px;width:34px;height:34px;font-size:23px}.case-top{height:190px}}
+@media(max-width:800px){
 
+  .links{
+    display:flex !important;
+    flex-direction:column;
+    position:fixed;
+    top:0;
+    right:-300px;
+    width:280px;
+    height:100vh;
+    padding:100px 25px 30px;
+    gap:20px;
+    background:#151e2b;
+    z-index:999;
+    transition:right .3s ease;
+    box-shadow:-10px 0 30px rgba(0,0,0,.4);
+  }
+
+  .links.active{
+    right:0;
+  }
+
+  .links a{
+    display:block;
+    padding:10px;
+    font-size:16px;
+  }
+
+}
 </style>
 </head>
 <body>
